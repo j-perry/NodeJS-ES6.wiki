@@ -6,7 +6,7 @@ It is recommended you view the project inside [Visual Studio Code](https://code.
 
 You'll need to install Robomongo, then create a database named 'saturday' and a collection named 'es6'.
 
-Install/use Postman to manually test your endpoints.
+Install/use [Postman](https://www.getpostman.com/) to manually test your endpoints.
 
 * Setup: npm i
 * Run: npm start
